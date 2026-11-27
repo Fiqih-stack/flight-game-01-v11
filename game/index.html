@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Harbour Run — Island Courier</title>
+<style>
+  html, body { margin: 0; padding: 0; overflow: hidden; background: #0a1420; height: 100%; }
+  #game { position: fixed; inset: 0; }
+  #game canvas { display: block; }
+  #hud { position: fixed; inset: 0; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="game"></div>
+<canvas id="hud"></canvas>
+<script src="vendor/three.min.js"></script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
